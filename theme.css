@@ -105,3 +105,67 @@
 .hero-text{max-width:600px;margin:auto;text-align:center}
 .hero-buttons,.hero-socials{justify-content:center}
 }
+
+/* ===== HERO PORTRAIT POSITION FIX ===== */
+
+@media (min-width: 951px) {
+    .hero {
+        min-height: 100vh;
+        align-items: center;
+        padding: 120px 0 90px;
+        overflow: hidden;
+    }
+
+    .hero .hero-content {
+        position: relative;
+        z-index: 3;
+    }
+
+    .hero-text {
+        max-width: 600px;
+    }
+
+    .portrait {
+        position: absolute;
+        right: 8%;
+        bottom: 55px;
+        height: min(68vh, 640px);
+        max-width: 42%;
+        width: auto;
+        object-fit: contain;
+        z-index: 2;
+    }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 950px) {
+    .hero {
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+        padding: 120px 0 70px;
+    }
+
+    .hero .hero-content {
+        order: 1;
+        width: 92%;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .portrait {
+        position: relative;
+        order: 2;
+        right: auto;
+        bottom: auto;
+        height: min(48vh, 420px);
+        max-width: 100%;
+        width: auto;
+        margin: 30px auto 0;
+        object-fit: contain;
+    }
+}
