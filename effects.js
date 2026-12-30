@@ -19,7 +19,7 @@ addEventListener("scroll", grow, { passive: true });
 grow();
 
 // Stats around the arch, taken from the Education and Projects sections
-[["7.3","CGPA at REVA University"],["83%","Higher secondary"],["87%","School"],["5","Projects"]].forEach(([n, label], i) => {
+[["7.3","CGPA at REVA University"],["83%","Higher secondary"],["87%","School"],["3","Projects"]].forEach(([n, label], i) => {
     wrap.insertAdjacentHTML("beforeend", `<div class="stat s${i + 1}">${n}<small>${label}</small></div>`);
 });
 
