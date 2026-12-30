@@ -65,11 +65,6 @@
 /* one large project at a time */
 .projects-grid .project-card{flex-basis:min(820px,90%);min-height:440px;padding:56px}
 .projects-grid .project-card h3{font:600 clamp(30px,4vw,54px)/1.1 "Playfair Display",serif}
-/* closing headline */
-.links-section{text-align:center}
-.links-section .section-heading{justify-content:center}
-.links-section .section-heading h2{font-size:clamp(48px,8vw,104px);line-height:1.05}
-.links-section .social-card{text-align:left}
 .skills h2,.about h2{color:var(--dark)}
 .skills .section-heading h2,.about .section-heading h2{color:#0a1438}
 
