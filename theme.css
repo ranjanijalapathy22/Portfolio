@@ -734,4 +734,133 @@
         width: 100%;
     }
 }
+      
+/* ==========================================
+   FINAL HERO PORTRAIT VISIBILITY FIX
+========================================== */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero .hero-content {
+    position: relative;
+    z-index: 4;
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 600px;
+}
+
+.hero-portrait {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-portrait .portrait {
+    display: block !important;
+    position: relative !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 100%;
+    height: auto;
+    max-width: 650px;
+    max-height: 78vh;
+
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0 auto;
+    right: auto;
+    bottom: auto;
+
+    transform: perspective(1200px) rotateY(-7deg);
+    animation: none;
+
+    filter: drop-shadow(
+        0 15px 25px rgba(0, 0, 0, 0.3)
+    );
+}
+
+/* Keep decorative background text behind */
+.hero::after {
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 950px) {
+
+    .hero {
+        min-height: auto;
+        padding: 120px 0 60px;
+    }
+
+    .hero .hero-content {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero-buttons,
+    .hero-socials {
+        justify-content: center;
+    }
+
+    .hero-portrait {
+        width: 100%;
+    }
+
+    .hero-portrait .portrait {
+        width: 100%;
+        max-width: 500px;
+        max-height: none;
+        transform: none;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding-top: 110px;
+    }
+
+    .hero .hero-content {
+        width: 92%;
+    }
+
+    .hero-portrait .portrait {
+        max-width: 100%;
+    }
+}
 
