@@ -86,3 +86,22 @@
 /* smaller photo, no rotation */
 .portrait{animation:none;height:calc(82% - 90px)}
 @media(max-width:950px){.portrait{height:44vh}}
+
+/* photo in the middle, text on both sides */
+@media(min-width:1100px){
+.portrait{left:50%;right:auto;translate:-50% 0;height:min(calc(82% - 90px),580px)}
+.hero{align-items:center}
+.hero .hero-text{max-width:none;display:grid;grid-template-columns:1fr 460px 1fr;align-items:end}
+.hero-text>*{grid-column:3}
+.hero-text .eyebrow{grid-column:1;grid-row:1}
+.hero-text h1{grid-column:1;grid-row:2 / span 2;align-self:start;font-size:clamp(46px,4.4vw,72px)}
+.hero-text .hero-description{grid-row:1 / span 2;margin:0 0 24px}
+.hero-text .hero-buttons{grid-row:3}
+.hero-text .hero-socials{grid-row:4}
+}
+@media(max-width:1099px){
+.hero{flex-direction:column;justify-content:flex-end}
+.portrait{position:relative;right:auto;height:44vh;max-width:100%;margin-top:20px}
+.hero-text{max-width:600px;margin:auto;text-align:center}
+.hero-buttons,.hero-socials{justify-content:center}
+}
