@@ -101,3 +101,12 @@ section .section-heading h2{letter-spacing:-1.5px}
 .project-links a{padding:9px 18px;border:1px solid rgba(110,168,255,.4);border-radius:40px}
 .about-highlight{border-radius:14px;box-shadow:0 12px 30px rgba(11,79,214,.15)}
 .footer{border-top:1px solid rgba(110,168,255,.25)}
+
+/* home: fades from the laptop picture to the one facing the visitor, done by 3 seconds */
+.duo{position:absolute;z-index:2;right:3%;top:52%;width:50%;aspect-ratio:3/2;translate:0 -50%}
+.duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.duo .desk{animation:leave 1s ease 2s both}
+.duo .look{scale:1.18;transform-origin:50% 100%;-webkit-mask-image:linear-gradient(#000 76%,transparent);mask-image:linear-gradient(#000 76%,transparent);animation:arrive 1s ease 2s both}
+@keyframes leave{to{opacity:0}}
+@keyframes arrive{from{opacity:0}}
+@media(max-width:950px){.duo{position:relative;right:auto;top:auto;translate:none;width:100%;aspect-ratio:1;margin:0 auto 20px;flex:none}}
