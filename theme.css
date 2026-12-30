@@ -72,3 +72,7 @@
 .links-section .social-card{text-align:left}
 .skills h2,.about h2{color:var(--dark)}
 .skills .section-heading h2,.about .section-heading h2{color:#0a1438}
+
+/* no glow around the photo; large name behind it */
+.portrait{filter:none}
+.hero::after{content:'RANJANI';position:absolute;z-index:1;left:0;right:0;top:110px;pointer-events:none;text-align:center;font:700 min(19.5vw,330px)/1 "Playfair Display",serif;color:rgba(110,168,255,.16)}
